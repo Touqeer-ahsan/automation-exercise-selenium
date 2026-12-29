@@ -1,0 +1,20 @@
+# Maven build output
+target/
+
+# Test run output
+reports/
+screenshots/
+test-output/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# IntelliJ
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
