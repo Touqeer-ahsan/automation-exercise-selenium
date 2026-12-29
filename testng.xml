@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Automation Exercise Suite">
+
+    <!-- HTML report aur failure screenshot isi listener se bante hain -->
+    <listeners>
+        <listener class-name="utils.TestListener"/>
+    </listeners>
+
+    <test name="Automation Exercise Tests">
+        <classes>
+            <class name="tests.HomeTest"/>
+            <class name="tests.AuthTest"/>
+            <class name="tests.ShoppingTest"/>
+            <class name="tests.CheckoutTest"/>
+        </classes>
+    </test>
+
+</suite>
